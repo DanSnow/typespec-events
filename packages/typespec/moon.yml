@@ -13,6 +13,7 @@ tasks:
     toolchain: node
     inputs:
       - src/**/*
+      - build.config.ts
     outputs:
       - dist/**/*
   build-tsp:

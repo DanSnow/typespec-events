@@ -13,7 +13,7 @@
   "dependencies": {
     "@typespec-events/runtime": "workspace:*",
     "@typespec-events/typespec": "workspace:^",
-    "zod": "^4.0.5"
+    "zod": "^4.6.7"
   },
   "peerDependencies": {
     "@typespec/compiler": "^1.1.0"
