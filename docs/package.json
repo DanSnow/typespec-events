@@ -3,8 +3,8 @@
   "version": "0.0.1",
   "type": "module",
   "dependencies": {
-    "@astrojs/starlight": "^0.37.0",
-    "astro": "^5.12.0",
-    "sharp": "^0.34.2"
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.8",
+    "sharp": "^0.35.6"
   }
 }
