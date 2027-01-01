@@ -24,7 +24,7 @@ jobs:
           run_install: false
       - uses: actions/setup-node@v4
         with:
-          node-version: '24'
+          node-version: '26'
           cache: pnpm
       - name: Setup reviewdog
         uses: reviewdog/action-setup@v1.5.0
@@ -53,7 +53,7 @@ jobs:
           run_install: false
       - uses: actions/setup-node@v4
         with:
-          node-version: '24'
+          node-version: '26'
           cache: pnpm
       - run: pnpm install
       - run: pnpm run lint --format=github
