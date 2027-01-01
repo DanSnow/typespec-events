@@ -19,11 +19,11 @@ tasks:
     command:
       - tsp
       - compile
-      - "."
-      - "--warn-as-error"
-      - "--import"
-      - "@typespec/library-linter"
-      - "--no-emit"
+      - '.'
+      - '--warn-as-error'
+      - '--import'
+      - '@typespec/library-linter'
+      - '--no-emit'
     inputs:
       - lib/**/*
     toolchain: node
@@ -37,20 +37,19 @@ tasks:
       runDepsInParallel: true
   format-tsp:
     command:
-      - prettier
-      - "./**/*.tsp"
-      - "--write"
+      - tsp
+      - format
+      - '**/*.tsp'
     toolchain: node
   format-ts:
     command:
-      - biome
-      - format
+      - oxfmt
       - --write
+      - .
     toolchain: node
   lint:
     command:
-      - biome
-      - lint
+      - oxlint
       - --fix
     toolchain: node
   test:
@@ -67,5 +66,5 @@ tasks:
   typecheck:
     command:
       - tsc
-      - "--noEmit"
+      - '--noEmit'
     toolchain: node

@@ -21,14 +21,14 @@ tasks:
       runDepsInParallel: true
   format-ts:
     command:
-      - biome
-      - format
+      - oxfmt
       - --write
+      - .
     toolchain: node
   typecheck:
     command:
       - tsc
-      - "--noEmit"
+      - '--noEmit'
     toolchain: node
     inputs:
       - src/**/*

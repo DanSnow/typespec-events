@@ -1,10 +1,10 @@
 # https://moonrepo.dev/docs/config/toolchain
-$schema: "./cache/schemas/toolchains.json"
+$schema: './cache/schemas/toolchains.json'
 
 # extends: './shared/toolchains.yml'
 
 javascript:
-  packageManager: "pnpm"
+  packageManager: 'pnpm'
   dedupeOnLockfileChange: true
   # dependencyVersionFormat: 'workspace'
   inferTasksFromScripts: false

@@ -7,12 +7,12 @@ tasks:
     command:
       - tsp
       - compile
-      - "."
+      - '.'
     toolchain: node
     inputs:
-      - "**/*.tsp"
+      - '**/*.tsp'
     outputs:
-      - "tsp-output/**/*"
+      - 'tsp-output/**/*'
     deps:
       - ^:build
   test:
@@ -28,13 +28,13 @@ tasks:
       runDepsInParallel: true
   format-tsp:
     command:
-      - prettier
-      - "./**/*.tsp"
-      - "--write"
+      - tsp
+      - format
+      - '**/*.tsp'
     toolchain: node
   format-ts:
     command:
-      - biome
-      - format
+      - oxfmt
       - --write
+      - .
     toolchain: node

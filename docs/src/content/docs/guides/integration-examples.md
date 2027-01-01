@@ -7,4 +7,4 @@ description: Examples of integrating with popular tracking libraries.
 
 This section will provide examples of how to integrate the generated code and the `@typespec-events/runtime` package with popular tracking libraries (e.g., Segment, Google Analytics, Mixpanel).
 
-*(Content coming soon. If you have a specific integration you'd like to see documented, please let us know!)*
+_(Content coming soon. If you have a specific integration you'd like to see documented, please let us know!)_

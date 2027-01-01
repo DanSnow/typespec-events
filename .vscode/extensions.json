@@ -1,9 +1,4 @@
 {
-  "recommendations": [
-    "astro-build.astro-vscode",
-    "esbenp.prettier-vscode",
-    "typespec.typespec-vscode",
-    "biomejs.biome"
-  ],
+  "recommendations": ["astro-build.astro-vscode", "typespec.typespec-vscode", "oxc.oxc-vscode"],
   "unwantedRecommendations": []
 }

@@ -54,7 +54,7 @@ This monorepo contains the following packages:
 
     ```yaml
     emit:
-      - "@typespec-events/typespec"
+      - '@typespec-events/typespec'
     ```
 
 4.  **Generate the code:**
@@ -87,11 +87,13 @@ For more detailed information, please visit the **Official Documentation**.
 This project uses [pnpm](https://pnpm.io/) for package management and [Moon](https://moonrepo.dev/) for task running.
 
 1.  **Install dependencies:**
+
     ```bash
     pnpm install
     ```
 
 2.  **Run tests:**
+
     ```bash
     pnpm run test
     ```
@@ -100,4 +102,3 @@ This project uses [pnpm](https://pnpm.io/) for package management and [Moon](htt
     ```bash
     pnpm run build
     ```
-

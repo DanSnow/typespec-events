@@ -1,31 +1,31 @@
 {
   "name": "@typespec-events/typespec",
   "version": "0.0.3",
-  "type": "module",
+  "keywords": [
+    "event-tracking",
+    "events",
+    "tracking",
+    "typespec",
+    "user-tracking",
+    "zod"
+  ],
   "license": "MIT",
   "author": {
     "name": "DanSnow",
     "url": "https://github.com/DanSnow"
   },
-  "main": "dist/index.js",
-  "tspMain": "lib/main.tsp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DanSnow/typespec-events"
+  },
   "files": [
     "./dist/**/*",
     "./lib/**/*",
     "LICENSE",
     "README.md"
   ],
-  "publishConfig": {
-    "access": "public"
-  },
-  "keywords": [
-    "typespec",
-    "events",
-    "event-tracking",
-    "user-tracking",
-    "tracking",
-    "zod"
-  ],
+  "type": "module",
+  "main": "dist/index.js",
   "exports": {
     ".": {
       "typespec": "./lib/main.tsp",
@@ -41,8 +41,21 @@
       "default": "./dist/testing/index.js"
     }
   },
-  "peerDependencies": {
-    "@typespec/compiler": "^1.1.0"
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "moon run typespec:build --",
+    "lint": "moon run typespec:lint --",
+    "format": "moon run typespec:format --",
+    "test": "moon run typespec:test --",
+    "prepare": "test -z \"$MOON_VERSION\" && moon run --no-actions typespec:build || true"
+  },
+  "dependencies": {
+    "markdown-table": "^3.0.4",
+    "scule": "^1.3.0",
+    "tiny-invariant": "^1.3.3",
+    "zod": "^4.0.5"
   },
   "devDependencies": {
     "@types/node": "24.9.1",
@@ -54,22 +67,9 @@
     "vitest": "3.2.4",
     "zx": "8.8.5"
   },
-  "scripts": {
-    "build": "moon run typespec:build --",
-    "lint": "moon run typespec:lint --",
-    "format": "moon run typespec:format --",
-    "test": "moon run typespec:test --",
-    "prepare": "test -z \"$MOON_VERSION\" && moon run --no-actions typespec:build || true"
+  "peerDependencies": {
+    "@typespec/compiler": "^1.1.0"
   },
   "packageManager": "pnpm@10.30.0+sha512.2b5753de015d480eeb88f5b5b61e0051f05b4301808a82ec8b840c9d2adf7748eb352c83f5c1593ca703ff1017295bc3fdd3119abb9686efc96b9fcb18200937",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/DanSnow/typespec-events"
-  },
-  "dependencies": {
-    "markdown-table": "^3.0.4",
-    "scule": "^1.3.0",
-    "tiny-invariant": "^1.3.3",
-    "zod": "^4.0.5"
-  }
+  "tspMain": "lib/main.tsp"
 }

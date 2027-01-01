@@ -2,42 +2,12 @@
   "name": "@typespec-events/runtime",
   "version": "0.0.2",
   "description": "Runtime library for TypeSpec Events",
-  "main": "dist/index.mjs",
-  "type": "module",
-  "module": "dist/index.mjs",
-  "types": "dist/index.d.mts",
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.mts",
-      "default": "./dist/index.mjs"
-    }
-  },
-  "publishConfig": {
-    "access": "public"
-  },
-  "files": [
-    "dist/**/*",
-    "LICENSE",
-    "README.md"
-  ],
-  "scripts": {
-    "build": "moon run runtime:build --",
-    "test": "moon run runtime:test --",
-    "prepare": "test -z \"$MOON_VERSION\" && moon run --no-actions runtime:build || true"
-  },
-  "devDependencies": {
-    "@ark/attest": "0.56.0",
-    "type-fest": "5.4.4",
-    "typescript": "5.9.3",
-    "unbuild": "3.6.1",
-    "vitest": "3.2.4"
-  },
   "keywords": [
-    "typespec",
-    "events",
     "event-tracking",
-    "user-tracking",
+    "events",
     "tracking",
+    "typespec",
+    "user-tracking",
     "zod"
   ],
   "license": "MIT",
@@ -49,8 +19,38 @@
     "type": "git",
     "url": "https://github.com/DanSnow/typespec-events"
   },
+  "files": [
+    "dist/**/*",
+    "LICENSE",
+    "README.md"
+  ],
+  "type": "module",
+  "main": "dist/index.mjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "moon run runtime:build --",
+    "test": "moon run runtime:test --",
+    "prepare": "test -z \"$MOON_VERSION\" && moon run --no-actions runtime:build || true"
+  },
   "dependencies": {
     "@standard-schema/spec": "^1.0.0",
     "zod": "^4.0.5"
+  },
+  "devDependencies": {
+    "@ark/attest": "0.56.0",
+    "type-fest": "5.4.4",
+    "typescript": "5.9.3",
+    "unbuild": "3.6.1",
+    "vitest": "3.2.4"
   }
 }

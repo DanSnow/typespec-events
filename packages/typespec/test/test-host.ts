@@ -59,7 +59,7 @@ export async function emitWithDiagnostics(
     options: {
       // Merge the options property specifically
       ...defaultCompilerOptions.options, // Start with default options
-      ...(compilerOptions?.options || {}), // Merge any options provided by the test, including the nested emitter options
+      ...compilerOptions?.options, // Merge any options provided by the test, including the nested emitter options
     },
   };
 

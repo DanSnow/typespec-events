@@ -11,10 +11,10 @@ To configure the emitter, add an `options` block to your `tspconfig.yaml` file, 
 
 ```yaml
 emit:
-  - "@typespec-events/typespec"
+  - '@typespec-events/typespec'
 
 options:
-  "@typespec-events/typespec":
+  '@typespec-events/typespec':
     # Your options go here
     # optionName: value
 ```
@@ -23,32 +23,32 @@ Here are the available options:
 
 ## `output-dir`
 
-*   **Type:** `string`
-*   **Default:** `./tsp-output`
-*   **Description:** Specifies the directory where the generated code file (`events.zod.ts`) will be placed. The path is relative to the `tspconfig.yaml` file.
+- **Type:** `string`
+- **Default:** `./tsp-output`
+- **Description:** Specifies the directory where the generated code file (`events.zod.ts`) will be placed. The path is relative to the `tspconfig.yaml` file.
 
 Example:
 
 ```yaml
 options:
-  "@typespec-events/typespec":
+  '@typespec-events/typespec':
     output-dir: ./generated/events
 ```
 
 ## `schemaNamingConvention`
 
-*   **Type:** `string`
-*   **Default:** `"camelCase"`
-*   **Allowed values:** `"camelCase"`, `"PascalCase"`
-*   **Description:** Determines the naming convention used for the generated Zod schema variables and types.
-    *   `"camelCase"`: Generates names like `productViewedEventSchema`.
-    *   `"PascalCase"`: Generates names like `ProductViewedEventSchema`.
+- **Type:** `string`
+- **Default:** `"camelCase"`
+- **Allowed values:** `"camelCase"`, `"PascalCase"`
+- **Description:** Determines the naming convention used for the generated Zod schema variables and types.
+  - `"camelCase"`: Generates names like `productViewedEventSchema`.
+  - `"PascalCase"`: Generates names like `ProductViewedEventSchema`.
 
 Example:
 
 ```yaml
 options:
-  "@typespec-events/typespec":
+  '@typespec-events/typespec':
     schemaNamingConvention: PascalCase
 ```
 

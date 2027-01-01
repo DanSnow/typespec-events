@@ -1,26 +1,26 @@
 {
   "name": "typespec-events",
   "version": "1.0.0",
-  "devDependencies": {
-    "@biomejs/biome": "2.2.7",
-    "@moonrepo/cli": "2.6.10",
-    "@typespec/prettier-plugin-typespec": "1.9.0",
-    "lefthook": "1.13.6",
-    "prettier": "3.8.1",
-    "publint": "0.3.17",
-    "typescript": "5.9.3",
-    "ultracite": "5.2.17",
-    "vitest": "3.2.4"
-  },
+  "private": true,
+  "description": "",
+  "keywords": [],
+  "author": "",
   "scripts": {
     "test": "moon run :build && vitest",
     "build": "moon run :build",
-    "lint": "biome check",
+    "lint": "oxlint",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
     "typecheck": "moon run :typecheck"
   },
-  "description": "",
-  "author": "",
-  "keywords": [],
-  "private": true,
+  "devDependencies": {
+    "@moonrepo/cli": "2.6.10",
+    "lefthook": "1.13.6",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
+    "publint": "0.3.17",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  },
   "packageManager": "pnpm@10.30.0+sha512.2b5753de015d480eeb88f5b5b61e0051f05b4301808a82ec8b840c9d2adf7748eb352c83f5c1593ca703ff1017295bc3fdd3119abb9686efc96b9fcb18200937"
 }
