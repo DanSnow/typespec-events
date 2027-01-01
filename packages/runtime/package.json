@@ -21,9 +21,9 @@
     "README.md"
   ],
   "scripts": {
-    "build": "moon run build --",
-    "test": "moon run test --",
-    "prepare": "test -z \"$MOON_VERSION\" && moon run --no-actions build || true"
+    "build": "moon run runtime:build --",
+    "test": "moon run runtime:test --",
+    "prepare": "test -z \"$MOON_VERSION\" && moon run --no-actions runtime:build || true"
   },
   "devDependencies": {
     "@ark/attest": "0.56.0",

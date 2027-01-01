@@ -8,5 +8,5 @@ tasks:
     command:
       - astro
       - dev
-    local: true
+    preset: server
     toolchain: node

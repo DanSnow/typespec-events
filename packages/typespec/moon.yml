@@ -62,9 +62,8 @@ tasks:
     command:
       - unbuild
       - --watch
-    local: true
+    preset: server
     toolchain: node
-    preset: watcher
   typecheck:
     command:
       - tsc

@@ -1,2 +1,6 @@
 [tools]
 node = "22"
+
+[env]
+# moonrepo's plugins moved to ghcr.io/titon; drop this once moon defaults to it
+MOON_BUILTIN_REGISTRY_NAMESPACE = "titon"
