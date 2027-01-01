@@ -9,11 +9,11 @@ tasks:
     deps:
       - build
   build-ts:
-    command: unbuild
+    command: tsdown
     toolchain: node
     inputs:
       - src/**/*
-      - build.config.ts
+      - tsdown.config.ts
     outputs:
       - dist/**/*
   build-tsp:
@@ -60,7 +60,7 @@ tasks:
       - build
   watch:
     command:
-      - unbuild
+      - tsdown
       - --watch
     preset: server
     toolchain: node

@@ -62,8 +62,8 @@
     "@typespec/compiler": "latest",
     "@typespec/library-linter": "latest",
     "proper-tags": "2.0.2",
+    "tsdown": "0.23.13",
     "typescript": "6.0.3",
-    "unbuild": "3.6.1",
     "vitest": "5.1.2",
     "zx": "8.8.5"
   },
