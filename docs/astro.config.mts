@@ -14,11 +14,11 @@ export default defineConfig({
         {
           icon: 'github',
           label: 'GitHub',
-          href: 'https://github.com/withastro/starlight',
+          href: 'https://github.com/DanSnow/typespec-events',
         },
       ],
       editLink: {
-        baseUrl: 'https://github.com/DanSnow/hoarder-pipette/edit/main/docs/',
+        baseUrl: 'https://github.com/DanSnow/typespec-events/edit/main/docs/',
       },
       sidebar: [
         {
