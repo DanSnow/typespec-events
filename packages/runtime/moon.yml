@@ -1,10 +1,10 @@
 tasks:
   build:
-    command: unbuild
+    command: tsdown
     toolchain: node
     inputs:
       - src/**/*
-      - build.config.ts
+      - tsdown.config.ts
     outputs:
       - dist/**/*
   publish:
