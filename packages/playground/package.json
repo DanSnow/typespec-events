@@ -5,7 +5,7 @@
   "description": "Example usage of the @typespec-events/typespec library",
   "type": "module",
   "scripts": {
-    "build": "moon run build --"
+    "build": "moon run playground:build --"
   },
   "keywords": [],
   "author": "DanSnow",

@@ -21,11 +21,11 @@ pre-commit:
   parallel: true
   jobs:
     - name: format-ts
-      run: pnpm exec moon :format-ts
+      run: pnpm exec moon run :format-ts
       glob: "*.{js,ts,jsx,tsx,json,mjs}"
       stage_fixed: true
 
     - name: format-tsp
-      run: pnpm exec moon :format-tsp
+      run: pnpm exec moon run :format-tsp
       glob: "*.tsp"
       stage_fixed: true

@@ -58,11 +58,13 @@ jobs:
     if: ${{ needs.release-please.outputs.releases_created == 'true' }}
     env:
       NODE_OPTIONS: '--max-old-space-size=8192'
+      # moonrepo's plugins moved to ghcr.io/titon; drop this once moon defaults to it
+      MOON_BUILTIN_REGISTRY_NAMESPACE: titon
     steps:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 0
-      - uses: moonrepo/setup-toolchain@v0
+      - uses: titon/setup-toolchain@v0
       - uses: pnpm/action-setup@v4
         with:
           run_install: false
@@ -75,7 +77,7 @@ jobs:
         with:
           path: .moon/cache
           key: ${{ runner.os }}-moon
-      - run: moon run typespec:publish
+      - run: pnpm exec moon run typespec:publish
         if: ${{ needs.release-please.outputs.compiler_release_created == 'true' }}
-      - run: moon run runtime:publish
+      - run: pnpm exec moon run runtime:publish
         if: ${{ needs.release-please.outputs.runtime_release_created == 'true' }}
