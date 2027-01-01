@@ -21,7 +21,7 @@ jobs:
       # moonrepo's plugins moved to ghcr.io/titon; drop this once moon defaults to it
       MOON_BUILTIN_REGISTRY_NAMESPACE: titon
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: titon/setup-toolchain@v0
