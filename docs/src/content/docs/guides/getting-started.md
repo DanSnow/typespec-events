@@ -58,10 +58,10 @@ Create a `tspconfig.yaml` file in your project root (or where your main `.tsp` f
 
 ```yaml
 emit:
-  - "@typespec-events/typespec"
+  - '@typespec-events/typespec'
 
 options:
-  "@typespec-events/typespec":
+  '@typespec-events/typespec':
     # Specify output directory (optional, defaults to tsp-output)
     # output-dir: ./generated
     # Configure schema naming convention (optional, defaults to camelCase)

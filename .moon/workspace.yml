@@ -1,5 +1,5 @@
 # https://moonrepo.dev/docs/config/workspace
-$schema: "./cache/schemas/workspace.json"
+$schema: './cache/schemas/workspace.json'
 
 # extends: './shared/workspace.yml'
 
@@ -7,5 +7,5 @@ vcs:
   defaultBranch: main
 
 projects:
-  - "packages/*"
-  - "docs"
+  - 'packages/*'
+  - 'docs'

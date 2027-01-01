@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 120,
+  "singleQuote": true,
+  "ignorePatterns": [
+    "**/dist/**",
+    "**/tsp-output/**",
+    "**/CHANGELOG.md",
+    "**/__snapshots__/**",
+    ".clinerules/**",
+    ".release-please-manifest.json",
+    "pnpm-lock.yaml"
+  ]
+}

@@ -18,10 +18,10 @@ To generate Go structs from the TypeSpec definitions, you'll need to modify the 
 
 ```yaml
 emit:
-  - "@typespec-events/typespec"
+  - '@typespec-events/typespec'
 
 options:
-  "@typespec-events/typespec":
+  '@typespec-events/typespec':
     languages: [go]
 ```
 

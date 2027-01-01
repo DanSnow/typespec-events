@@ -13,10 +13,10 @@ To use the Go emitter, you need to configure it in your `tspconfig.yaml` file. S
 
 ```yaml
 emit:
-  - "@typespec-events/typespec"
+  - '@typespec-events/typespec'
 
 options:
-  "@typespec-events/typespec":
+  '@typespec-events/typespec':
     languages: [go]
 ```
 

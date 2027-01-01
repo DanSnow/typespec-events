@@ -22,10 +22,10 @@ pre-commit:
   jobs:
     - name: format-ts
       run: pnpm exec moon run :format-ts
-      glob: "*.{js,ts,jsx,tsx,json,mjs}"
+      glob: '*.{js,ts,jsx,tsx,json,mjs}'
       stage_fixed: true
 
     - name: format-tsp
       run: pnpm exec moon run :format-tsp
-      glob: "*.tsp"
+      glob: '*.tsp'
       stage_fixed: true

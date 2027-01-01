@@ -1,10 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:js-lib",
-    ":automergeMinor",
-    "customManagers:biomeVersions"
-  ],
+  "extends": ["config:js-lib", ":automergeMinor"],
   "semanticCommitScope": "deps",
   "automergeType": "pr",
   "prCreation": "immediate",

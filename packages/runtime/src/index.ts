@@ -1,6 +1,5 @@
 import type { StandardSchemaV1 } from '@standard-schema/spec';
 
-// biome-ignore lint/suspicious/noExplicitAny: This is for properties
 type Properties = Record<string, any>;
 type PropertiesSchemaType = StandardSchemaV1<Properties>;
 

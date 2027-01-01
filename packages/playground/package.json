@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "description": "Example usage of the @typespec-events/typespec library",
+  "keywords": [],
+  "license": "MIT",
+  "author": "DanSnow",
   "type": "module",
   "scripts": {
     "build": "moon run playground:build --"
   },
-  "keywords": [],
-  "author": "DanSnow",
-  "license": "MIT",
   "dependencies": {
     "@typespec-events/runtime": "workspace:*",
     "@typespec-events/typespec": "workspace:^",

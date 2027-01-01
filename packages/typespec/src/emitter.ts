@@ -46,6 +46,7 @@ function collectNonEventModels(eventModels: Map<Model, string>, program: Program
   });
 
   // Reverse the order of the nonEventModels Set
+  // oxlint-disable-next-line unicorn/no-array-reverse -- operates on a fresh copy; toReversed needs lib es2023
   const reversedNonEventModels = Array.from(nonEventModels).reverse();
   return new Set(reversedNonEventModels);
 }
