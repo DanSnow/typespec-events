@@ -24,8 +24,8 @@ importers:
         specifier: 0.3.25
         version: 0.3.25
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.5.1)(yaml@2.9.1))
@@ -68,19 +68,19 @@ importers:
     devDependencies:
       '@ark/attest':
         specifier: 0.59.12
-        version: 0.59.12(arktype@3.0.11)(typescript@6.0.3)
+        version: 0.59.12(arktype@3.0.11)(typescript@7.1.2)
       arktype:
         specifier: 3.0.11
         version: 3.0.11
       tsdown:
         specifier: 0.23.13
-        version: 0.23.13(publint@0.3.25)(typescript@6.0.3)
+        version: 0.23.13(publint@0.3.25)(typescript@7.1.2)
       type-fest:
         specifier: 6.0.3
         version: 6.0.3
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(jiti@2.5.1)(yaml@2.9.1))
@@ -114,10 +114,10 @@ importers:
         version: 2.0.2
       tsdown:
         specifier: 0.23.13
-        version: 0.23.13(publint@0.3.25)(typescript@6.0.3)
+        version: 0.23.13(publint@0.3.25)(typescript@7.1.2)
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.5)(vite@8.4.6(@types/node@24.19.5)(jiti@2.5.1)(yaml@2.9.1))
@@ -2699,11 +2699,6 @@ packages:
     resolution: {integrity: sha512-MOJXegkac3h+sWdVb6VY/ACclsa71z3BprNpedGV8ljIzYCo+LRWgyIkWhidKNoiNJOb6kUds1pNCyzQ2p6hJQ==}
     engines: {node: '>=22'}
 
-  typescript@6.0.3:
-    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
-    engines: {node: '>=14.17'}
-    hasBin: true
-
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
     engines: {node: '>=16.20.0'}
@@ -3011,15 +3006,15 @@ packages:
 
 snapshots:
 
-  '@ark/attest@0.59.12(arktype@3.0.11)(typescript@6.0.3)':
+  '@ark/attest@0.59.12(arktype@3.0.11)(typescript@7.1.2)':
     dependencies:
       '@ark/fs': 0.57.11
       '@prettier/sync': 0.6.1(prettier@3.6.2)
       '@typescript/analyze-trace': 0.10.1
-      '@typescript/vfs': 1.6.1(typescript@6.0.3)
+      '@typescript/vfs': 1.6.1(typescript@7.1.2)
       arktype: 3.0.11
       prettier: 3.6.2
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
@@ -4049,10 +4044,10 @@ snapshots:
   '@typescript/typescript-win32-x64@7.1.2':
     optional: true
 
-  '@typescript/vfs@1.6.1(typescript@6.0.3)':
+  '@typescript/vfs@1.6.1(typescript@7.1.2)':
     dependencies:
       debug: 4.4.3
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
@@ -5230,14 +5225,14 @@ snapshots:
       nlcst-to-string: 4.0.0
       unist-util-visit: 5.2.0
 
-  rolldown-plugin-dts@0.31.3(rolldown@1.6.0)(typescript@6.0.3):
+  rolldown-plugin-dts@0.31.3(rolldown@1.6.0)(typescript@7.1.2):
     dependencies:
       get-tsconfig: 5.0.0-beta.7
       obug: 3.0.0
       rolldown: 1.6.0
       yuku: 0.30.2
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@yuku-toolchain/wasm'
 
@@ -5491,7 +5486,7 @@ snapshots:
 
   trough@2.2.0: {}
 
-  tsdown@0.23.13(publint@0.3.25)(typescript@6.0.3):
+  tsdown@0.23.13(publint@0.3.25)(typescript@7.1.2):
     dependencies:
       cac: 7.1.1
       defu: 6.1.7
@@ -5501,7 +5496,7 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       rolldown: 1.6.0
-      rolldown-plugin-dts: 0.31.3(rolldown@1.6.0)(typescript@6.0.3)
+      rolldown-plugin-dts: 0.31.3(rolldown@1.6.0)(typescript@7.1.2)
       tinyexec: 1.6.0
       tinyglobby: 0.2.17
       tinyps: 0.5.2
@@ -5509,7 +5504,7 @@ snapshots:
       verkit: 0.5.0
     optionalDependencies:
       publint: 0.3.25
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@volar/typescript'
       - '@vue/language-core'
@@ -5523,8 +5518,6 @@ snapshots:
   type-fest@6.0.3:
     dependencies:
       tagged-tag: 1.0.0
-
-  typescript@6.0.3: {}
 
   typescript@7.1.2:
     optionalDependencies:
@@ -5549,7 +5542,6 @@ snapshots:
       '@typescript/typescript-sunos-x64': 7.1.2
       '@typescript/typescript-win32-arm64': 7.1.2
       '@typescript/typescript-win32-x64': 7.1.2
-    optional: true
 
   ufo@1.6.4: {}
 
