@@ -1,5 +1,5 @@
 [tools]
-node = "24"
+node = "26"
 
 [env]
 # moonrepo's plugins moved to ghcr.io/titon; drop this once moon defaults to it
